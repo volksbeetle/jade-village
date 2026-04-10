@@ -1,0 +1,632 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jade Village — Every Brain is Beautiful</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=Bubblegum+Sans&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="navbar">
+    <div class="nav-inner">
+      <a href="#home" class="nav-logo">🏮 Jade Village</a>
+      <ul class="nav-links">
+        <li><a href="#characters">Meet the Gang</a></li>
+        <li><a href="#autism">Autism</a></li>
+        <li><a href="#adhd">ADHD</a></li>
+        <li><a href="#anxiety">Anxiety</a></li>
+        <li><a href="#tips">Parent Tips</a></li>
+        <li><a href="#resources" class="nav-cta">Resources</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Open menu">&#9776;</button>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <img src="images/jade-village.png" alt="Jade Village" class="village-bg" />
+      <div class="hero-overlay"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-badge">Every Brain is Beautiful ✨</div>
+      <h1 class="hero-title">Welcome to<br /><span class="gradient-text">Jade Village</span></h1>
+      <p class="hero-sub">A warm, playful place where parents learn about autism &amp; ADHD through the adventures of Pho Boy, Bamboo Boy, and the Chop Chip Twins.</p>
+      <div class="hero-buttons">
+        <a href="#characters" class="btn-primary">Meet the Characters</a>
+        <a href="#autism" class="btn-secondary">Start Learning</a>
+      </div>
+    </div>
+    <div class="hero-characters">
+      <div class="hero-char float-slow">
+        <img src="images/pho-boy.png" alt="Pho Boy" />
+        <span class="char-tag">Pho Boy</span>
+      </div>
+      <div class="hero-char float-mid">
+        <img src="images/chop-chip-twins.png" alt="Chop Chip Twins" />
+        <span class="char-tag">Chop Chip Twins</span>
+      </div>
+      <div class="hero-char float-fast">
+        <img src="images/bamboo-boy.png" alt="Bamboo Boy" />
+        <span class="char-tag">Bamboo Boy</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUICK STATS BANNER -->
+  <section class="stats-banner">
+    <div class="stat-item">
+      <span class="stat-num">1 in 36</span>
+      <span class="stat-label">children in the US are diagnosed with autism</span>
+    </div>
+    <div class="stat-divider"></div>
+    <div class="stat-item">
+      <span class="stat-num">1 in 9</span>
+      <span class="stat-label">children have been diagnosed with ADHD</span>
+    </div>
+    <div class="stat-divider"></div>
+    <div class="stat-item">
+      <span class="stat-num">50%</span>
+      <span class="stat-label">of kids with autism also have ADHD</span>
+    </div>
+    <div class="stat-divider"></div>
+    <div class="stat-item">
+      <span class="stat-num">💛</span>
+      <span class="stat-label">You are not alone — community matters</span>
+    </div>
+  </section>
+
+  <!-- MEET THE CHARACTERS -->
+  <section class="section characters-section" id="characters">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-badge">Our Friends</div>
+        <h2>Meet the Gang</h2>
+        <p>Three extraordinary kids who show the world that neurodivergent brains are full of magic, energy, and heart.</p>
+      </div>
+
+      <!-- PHO BOY -->
+      <div class="character-card card-pho" id="pho-section">
+        <div class="char-image-wrap">
+          <div class="char-glow glow-orange"></div>
+          <img src="images/pho-boy.png" alt="Pho Boy" class="char-img" />
+        </div>
+        <div class="char-info">
+          <div class="char-badge badge-autism">Autism + ADHD</div>
+          <h3 class="char-name">🍜 Pho Boy</h3>
+          <p class="char-age">Age 10 · He/Him · The Heart of Jade Village</p>
+          <p class="char-bio">
+            Pho Boy is the warm, steaming soul of Jade Village. He notices things nobody else does — the way light bounces off a puddle, the exact rhythm of a rainstorm. He loves deep conversations about noodles, dinosaurs, and how the universe works. His brain thinks in patterns and pictures, and when he finds something he loves, he loves it <em>completely</em>.
+          </p>
+          <div class="char-traits">
+            <div class="trait">🎯 Hyper-focused on his passions</div>
+            <div class="trait">🌟 Sees patterns in everything</div>
+            <div class="trait">💬 Communicates in his own unique way</div>
+            <div class="trait">🤗 The most loyal friend you'll ever have</div>
+          </div>
+          <a href="#autism" class="char-learn-btn">Learn About Autism →</a>
+        </div>
+      </div>
+
+      <!-- CHOP CHIP TWINS -->
+      <div class="character-card card-twins reverse" id="twins-section">
+        <div class="char-image-wrap">
+          <div class="char-glow glow-pink"></div>
+          <img src="images/chop-chip-twins.png" alt="Chop Chip Twins" class="char-img" />
+        </div>
+        <div class="char-info">
+          <div class="char-badge badge-adhd">ADHD</div>
+          <h3 class="char-name">🥢 Chop &amp; Chip</h3>
+          <p class="char-age">Twins · She/He · The Energy of Jade Village</p>
+          <p class="char-bio">
+            Chop and Chip are the vibrant, lantern-lit energy that keeps Jade Village dancing. Chop is creative and impulsive — she comes up with ten brilliant ideas before breakfast. Chip is energetic and fearless — he's already tried eight of them. Together they're unstoppable, unforgettable, and absolutely impossible to keep up with (in the best way).
+          </p>
+          <div class="char-traits">
+            <div class="trait">⚡ Boundless energy and enthusiasm</div>
+            <div class="trait">🎨 Wildly creative minds</div>
+            <div class="trait">🚀 Act first, think later (sometimes)</div>
+            <div class="trait">🌈 Turn everything into an adventure</div>
+          </div>
+          <a href="#adhd" class="char-learn-btn">Learn About ADHD →</a>
+        </div>
+      </div>
+
+      <!-- BAMBOO BOY -->
+      <div class="character-card card-bamboo" id="bamboo-section">
+        <div class="char-image-wrap">
+          <div class="char-glow glow-green"></div>
+          <img src="images/bamboo-boy.png" alt="Bamboo Boy" class="char-img" />
+        </div>
+        <div class="char-info">
+          <div class="char-badge badge-anxiety">Health Anxiety</div>
+          <h3 class="char-name">🎋 Bamboo Boy</h3>
+          <p class="char-age">Age 10 · He/Him · The Worrier of Jade Village</p>
+          <p class="char-bio">
+            Bamboo Boy feels everything deeply. With his big worried eyes and little hands pressed to his chest, he's always certain something is wrong — a headache must mean something serious, a tummy ache is definitely an emergency. But underneath all that worry is a child who cares deeply, feels everything intensely, and just needs to know the world is safe.
+          </p>
+          <div class="char-traits">
+            <div class="trait">💚 Deeply empathetic and caring</div>
+            <div class="trait">🔬 Hyper-aware of bodily sensations</div>
+            <div class="trait">🤝 Needs reassurance and routine</div>
+            <div class="trait">🌱 Grows stronger every day</div>
+          </div>
+          <a href="#anxiety" class="char-learn-btn">Learn About Anxiety →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- AUTISM SECTION -->
+  <section class="section learn-section autism-section" id="autism">
+    <div class="section-wave wave-top"></div>
+    <div class="container">
+      <div class="section-header light">
+        <div class="section-badge badge-white">Pho Boy's World</div>
+        <h2>Understanding Autism</h2>
+        <p>Autism spectrum disorder (ASD) is a difference in how a person's brain processes information — not a deficit, but a different way of experiencing the world.</p>
+      </div>
+
+      <div class="learn-grid">
+        <div class="learn-card">
+          <div class="learn-icon">🧩</div>
+          <h4>What Is Autism?</h4>
+          <p>Autism is a neurodevelopmental condition that affects how people communicate, interact, and experience the world. It's a <strong>spectrum</strong> — every autistic person is unique.</p>
+        </div>
+        <div class="learn-card">
+          <div class="learn-icon">🔍</div>
+          <h4>Signs to Look For</h4>
+          <ul>
+            <li>Delayed speech or unique communication style</li>
+            <li>Intense interests in specific topics</li>
+            <li>Sensitivity to sounds, textures, or lights</li>
+            <li>Preference for routine and predictability</li>
+            <li>Difficulty reading social cues</li>
+          </ul>
+        </div>
+        <div class="learn-card">
+          <div class="learn-icon">💪</div>
+          <h4>Autistic Strengths</h4>
+          <ul>
+            <li>Exceptional attention to detail</li>
+            <li>Deep, passionate expertise in interests</li>
+            <li>Honest and direct communication</li>
+            <li>Strong visual and pattern thinking</li>
+            <li>Unique, creative problem-solving</li>
+          </ul>
+        </div>
+        <div class="learn-card">
+          <div class="learn-icon">👨‍👩‍👧</div>
+          <h4>How Parents Can Help</h4>
+          <ul>
+            <li>Create consistent routines and clear expectations</li>
+            <li>Celebrate your child's special interests</li>
+            <li>Use visual supports (schedules, charts)</li>
+            <li>Seek early intervention and therapy</li>
+            <li>Connect with other autism families</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="myth-busters">
+        <h3>🚫 Myth Busters with Pho Boy</h3>
+        <div class="myths-grid">
+          <div class="myth-card">
+            <div class="myth-label">MYTH</div>
+            <p>"Autistic kids don't want friends."</p>
+            <div class="fact-label">FACT</div>
+            <p>Many autistic kids deeply <em>want</em> connection — they may just connect differently. Pho Boy loves his friends more than anything!</p>
+          </div>
+          <div class="myth-card">
+            <div class="myth-label">MYTH</div>
+            <p>"Autism is caused by vaccines."</p>
+            <div class="fact-label">FACT</div>
+            <p>This has been thoroughly debunked. Autism is genetic and neurological in origin.</p>
+          </div>
+          <div class="myth-card">
+            <div class="myth-label">MYTH</div>
+            <p>"Autistic people can't succeed."</p>
+            <div class="fact-label">FACT</div>
+            <p>Many autistic people are scientists, artists, engineers, and leaders. Difference is not disadvantage.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="pho-tip">
+        <img src="images/pho-boy.png" alt="Pho Boy" class="tip-char" />
+        <div class="tip-bubble">
+          <strong>Pho Boy Says:</strong> "I love the way noodles curl perfectly in the bowl — every single one is different, and that's what makes pho so delicious. I think brains are kind of like that too. 🍜"
+        </div>
+      </div>
+    </div>
+    <div class="section-wave wave-bottom"></div>
+  </section>
+
+  <!-- ADHD SECTION -->
+  <section class="section learn-section adhd-section" id="adhd">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-badge">Chop &amp; Chip's World</div>
+        <h2>Understanding ADHD</h2>
+        <p>ADHD is a neurodevelopmental condition affecting attention, impulse control, and activity levels. It comes with incredible energy and creativity — it just needs the right channel.</p>
+      </div>
+
+      <div class="adhd-types">
+        <div class="type-card type-inattentive">
+          <h4>😶‍🌫️ Inattentive Type</h4>
+          <ul>
+            <li>Easily distracted by surroundings</li>
+            <li>Forgets tasks or loses things often</li>
+            <li>Difficulty organizing or finishing tasks</li>
+            <li>Daydreams frequently</li>
+          </ul>
+        </div>
+        <div class="type-card type-hyperactive">
+          <h4>⚡ Hyperactive-Impulsive Type</h4>
+          <ul>
+            <li>Fidgets, taps, or can't sit still</li>
+            <li>Talks excessively or interrupts</li>
+            <li>Runs or climbs in inappropriate situations</li>
+            <li>Acts without thinking first</li>
+          </ul>
+        </div>
+        <div class="type-card type-combined">
+          <h4>🌀 Combined Type</h4>
+          <p>Shows signs of both inattentive and hyperactive-impulsive. This is the most common presentation and what both Chop and Chip have!</p>
+        </div>
+      </div>
+
+      <div class="adhd-brain-facts">
+        <h3>⚡ Inside the ADHD Brain</h3>
+        <div class="brain-grid">
+          <div class="brain-fact">
+            <span class="brain-icon">🧠</span>
+            <p>ADHD brains have differences in dopamine regulation — the "reward" chemical that helps with motivation and focus.</p>
+          </div>
+          <div class="brain-fact">
+            <span class="brain-icon">⏰</span>
+            <p>Kids with ADHD often struggle with "time blindness" — difficulty sensing how much time is passing.</p>
+          </div>
+          <div class="brain-fact">
+            <span class="brain-icon">🎯</span>
+            <p>"Hyperfocus" is real — when something is exciting, ADHD brains can lock in with laser intensity for hours.</p>
+          </div>
+          <div class="brain-fact">
+            <span class="brain-icon">😮‍💨</span>
+            <p>Emotional regulation can be harder — feelings hit fast and strong. This is called emotional dysregulation.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="learn-grid">
+        <div class="learn-card adhd-card">
+          <div class="learn-icon">🏠</div>
+          <h4>At Home</h4>
+          <ul>
+            <li>Use visual timers for transitions</li>
+            <li>Break big tasks into small steps</li>
+            <li>Allow movement breaks</li>
+            <li>Praise effort, not just results</li>
+          </ul>
+        </div>
+        <div class="learn-card adhd-card">
+          <div class="learn-icon">🏫</div>
+          <h4>At School</h4>
+          <ul>
+            <li>Request a 504 plan or IEP if needed</li>
+            <li>Seat near the teacher, away from distractions</li>
+            <li>Allow fidget tools or standing desks</li>
+            <li>Extended time on tests</li>
+          </ul>
+        </div>
+        <div class="learn-card adhd-card">
+          <div class="learn-icon">🌟</div>
+          <h4>ADHD Superpowers</h4>
+          <ul>
+            <li>Incredible creativity and inventiveness</li>
+            <li>High energy and enthusiasm</li>
+            <li>Hyperfocus on passions</li>
+            <li>Resilience from overcoming challenges</li>
+          </ul>
+        </div>
+        <div class="learn-card adhd-card">
+          <div class="learn-icon">💊</div>
+          <h4>Treatment Options</h4>
+          <ul>
+            <li>Behavioral therapy (often first-line for kids)</li>
+            <li>Parent training programs</li>
+            <li>Medication (consult your doctor)</li>
+            <li>Exercise, sleep, and nutrition support</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="twins-tip">
+        <div class="tip-bubble bubble-pink">
+          <strong>Chop Says:</strong> "I had five ideas while you were reading that. Want to hear them all at once? 🎨"
+        </div>
+        <img src="images/chop-chip-twins.png" alt="Chop Chip Twins" class="tip-char tip-twins" />
+        <div class="tip-bubble bubble-blue">
+          <strong>Chip Says:</strong> "I already started doing them. We can figure out the plan later. 🚀"
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ANXIETY / BAMBOO BOY SECTION -->
+  <section class="section learn-section bamboo-section" id="anxiety">
+    <div class="section-wave wave-top green-wave"></div>
+    <div class="container">
+      <div class="section-header light">
+        <div class="section-badge badge-white">Bamboo Boy's World</div>
+        <h2>Understanding Health Anxiety</h2>
+        <p>Health anxiety (sometimes called hypochondria) is when a child becomes excessively worried about having a serious illness — even when medical tests show they're fine.</p>
+      </div>
+
+      <div class="bamboo-layout">
+        <div class="bamboo-info">
+          <div class="learn-grid two-col">
+            <div class="learn-card green-card">
+              <div class="learn-icon">😟</div>
+              <h4>What Does It Look Like?</h4>
+              <ul>
+                <li>Frequent complaints of stomachaches, headaches</li>
+                <li>Googling symptoms obsessively</li>
+                <li>Repeatedly asking for reassurance</li>
+                <li>Avoiding activities out of fear of getting hurt</li>
+                <li>Missing school due to physical complaints</li>
+              </ul>
+            </div>
+            <div class="learn-card green-card">
+              <div class="learn-icon">🌿</div>
+              <h4>Why Does It Happen?</h4>
+              <ul>
+                <li>Anxiety can manifest as physical symptoms</li>
+                <li>Heightened sensitivity to body sensations</li>
+                <li>May run in families</li>
+                <li>Often linked to a stressful event</li>
+                <li>Can co-occur with autism or ADHD</li>
+              </ul>
+            </div>
+            <div class="learn-card green-card">
+              <div class="learn-icon">💚</div>
+              <h4>How to Help at Home</h4>
+              <ul>
+                <li>Validate feelings without reinforcing fear</li>
+                <li>Avoid excessive reassurance — it feeds anxiety</li>
+                <li>Create calm, predictable routines</li>
+                <li>Teach belly breathing and grounding techniques</li>
+                <li>Seek Cognitive Behavioral Therapy (CBT)</li>
+              </ul>
+            </div>
+            <div class="learn-card green-card">
+              <div class="learn-icon">🌱</div>
+              <h4>What Actually Helps</h4>
+              <ul>
+                <li><strong>CBT</strong> is the gold-standard treatment</li>
+                <li>Exposure therapy (gradual, safe exposure)</li>
+                <li>Mindfulness and body awareness exercises</li>
+                <li>Reducing "sick role" behaviors at home</li>
+                <li>Connecting with a pediatric therapist</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="bamboo-tip">
+        <img src="images/bamboo-boy.png" alt="Bamboo Boy" class="tip-char tip-bamboo" />
+        <div class="tip-bubble bubble-green">
+          <strong>Bamboo Boy Says:</strong> "I know every tummy flutter and every small ache. But my friends help me remember — sometimes a feeling is just a feeling, not a warning. And that's okay. 🌿"
+        </div>
+      </div>
+    </div>
+    <div class="section-wave wave-bottom green-wave"></div>
+  </section>
+
+  <!-- PARENT TIPS -->
+  <section class="section tips-section" id="tips">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-badge">For Caregivers</div>
+        <h2>Parent Tips from Jade Village</h2>
+        <p>Raising a neurodivergent child is a journey of discovery. Here are some evidence-based tools to help you along the way.</p>
+      </div>
+
+      <div class="tips-tabs">
+        <button class="tab-btn active" data-tab="daily">Daily Life</button>
+        <button class="tab-btn" data-tab="school">School</button>
+        <button class="tab-btn" data-tab="emotional">Emotional Support</button>
+        <button class="tab-btn" data-tab="self-care">Your Self-Care</button>
+      </div>
+
+      <div class="tab-content active" id="tab-daily">
+        <div class="tips-grid">
+          <div class="tip-item">
+            <div class="tip-num">01</div>
+            <h4>Visual Schedules</h4>
+            <p>Post a picture-based daily schedule on the fridge. Predictability reduces anxiety and meltdowns for both autistic and ADHD kids.</p>
+          </div>
+          <div class="tip-item">
+            <div class="tip-num">02</div>
+            <h4>The 5-Minute Warning</h4>
+            <p>Always give a heads-up before transitions. "In 5 minutes we're leaving the park." This prevents the shock of abrupt changes.</p>
+          </div>
+          <div class="tip-item">
+            <div class="tip-num">03</div>
+            <h4>Sensory-Friendly Space</h4>
+            <p>Create a calm corner with dim lighting, soft textures, and noise-canceling headphones. A safe place to self-regulate.</p>
+          </div>
+          <div class="tip-item">
+            <div class="tip-num">04</div>
+            <h4>One Instruction at a Time</h4>
+            <p>Instead of "Go upstairs, brush your teeth, put on pajamas, and get in bed," try one step at a time with check-ins.</p>
+          </div>
+          <div class="tip-item">
+            <div class="tip-num">05</div>
+            <h4>Celebrate Micro-Wins</h4>
+            <p>Notice and name small victories. "You stayed calm when the show ended! That was really hard and you did it."</p>
+          </div>
+          <div class="tip-item">
+            <div class="tip-num">06</div>
+            <h4>Consistent Sleep Routine</h4>
+            <p>Neurodivergent brains are especially sensitive to sleep disruption. A consistent, screen-free wind-down routine is crucial.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="tab-content" id="tab-school">
+        <div class="tips-grid">
+          <div class="tip-item">
+            <div class="tip-num">01</div>
+            <h4>Request an IEP or 504</h4>
+            <p>An Individualized Education Plan (IEP) or 504 Plan provides legally protected accommodations. Ask the school counselor how to start the process.</p>
+          </div>
+          <div class="tip-item">
+            <div class="tip-num">02</div>
+            <h4>Partner with the Teacher</h4>
+            <p>Share a one-page "about my child" document at the start of the year. Teachers who understand your child can be your biggest allies.</p>
+          </div>
+          <div class="tip-item">
+            <div class="tip-num">03</div>
+            <h4>Watch for Masking</h4>
+            <p>Autistic girls especially learn to "mask" at school and then melt down at home. If home is harder than school, dig deeper with your child.</p>
+          </div>
+          <div class="tip-item">
+            <div class="tip-num">04</div>
+            <h4>Homework Strategies</h4>
+            <p>Do homework right after a snack and movement break — not immediately after school. Break it into 10-minute chunks with breaks between.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="tab-content" id="tab-emotional">
+        <div class="tips-grid">
+          <div class="tip-item">
+            <div class="tip-num">01</div>
+            <h4>Name the Feeling</h4>
+            <p>"It looks like you're feeling overwhelmed right now." Labeling emotions reduces the intensity of the emotional experience for kids.</p>
+          </div>
+          <div class="tip-item">
+            <div class="tip-num">02</div>
+            <h4>Co-Regulate First</h4>
+            <p>You can't teach a child to regulate when they're in meltdown. First, stay calm yourself, get low, use a quiet voice. Teach skills when they're calm.</p>
+          </div>
+          <div class="tip-item">
+            <div class="tip-num">03</div>
+            <h4>The HALT Check</h4>
+            <p>Before a meltdown escalates, ask: Is my child Hungry, Angry, Lonely, or Tired? Address the basic need first.</p>
+          </div>
+          <div class="tip-item">
+            <div class="tip-num">04</div>
+            <h4>Repair After Conflict</h4>
+            <p>After things calm down, reconnect. "That was hard for both of us. I love you no matter what." This builds safety and trust.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="tab-content" id="tab-self-care">
+        <div class="tips-grid">
+          <div class="tip-item">
+            <div class="tip-num">01</div>
+            <h4>You Can't Pour from Empty</h4>
+            <p>Parenting a neurodivergent child is intense. Regular respite — even 30 minutes alone — is not a luxury, it's a necessity.</p>
+          </div>
+          <div class="tip-item">
+            <div class="tip-num">02</div>
+            <h4>Find Your Village</h4>
+            <p>Connect with other parents through CHADD, Autism Society, or local support groups. Being understood by people who truly get it matters.</p>
+          </div>
+          <div class="tip-item">
+            <div class="tip-num">03</div>
+            <h4>Process Your Grief</h4>
+            <p>It's okay to grieve the journey you expected. A diagnosis changes things. Processing that with a therapist helps you show up better for your child.</p>
+          </div>
+          <div class="tip-item">
+            <div class="tip-num">04</div>
+            <h4>Celebrate Your Wins</h4>
+            <p>You are doing something incredibly hard with love every single day. Notice your progress. You are enough.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RESOURCES -->
+  <section class="section resources-section" id="resources">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-badge">Get Support</div>
+        <h2>Resources for Families</h2>
+        <p>You don't have to figure this out alone. Here are trusted organizations and tools for your journey.</p>
+      </div>
+
+      <div class="resources-grid">
+        <div class="resource-card rc-autism">
+          <div class="rc-icon">🧩</div>
+          <h4>Autism Resources</h4>
+          <ul>
+            <li><strong>Autism Society of America</strong><br /><span>autism-society.org</span></li>
+            <li><strong>Autism Speaks</strong><br /><span>autismspeaks.org — toolkits &amp; resource guide</span></li>
+            <li><strong>AANE</strong><br /><span>aane.org — Asperger/Autism Network</span></li>
+            <li><strong>SPARK for Autism</strong><br /><span>sparkforautism.org — research community</span></li>
+          </ul>
+        </div>
+        <div class="resource-card rc-adhd">
+          <div class="rc-icon">⚡</div>
+          <h4>ADHD Resources</h4>
+          <ul>
+            <li><strong>CHADD</strong><br /><span>chadd.org — Children &amp; Adults with ADHD</span></li>
+            <li><strong>ADDitude Magazine</strong><br /><span>additudemag.com — strategies &amp; expert advice</span></li>
+            <li><strong>ADHD Aware</strong><br /><span>adhdaware.org.uk — international community</span></li>
+            <li><strong>How to ADHD (YouTube)</strong><br /><span>Evidence-based videos for families</span></li>
+          </ul>
+        </div>
+        <div class="resource-card rc-anxiety">
+          <div class="rc-icon">💚</div>
+          <h4>Anxiety Resources</h4>
+          <ul>
+            <li><strong>Anxiety &amp; Depression Assoc. of America</strong><br /><span>adaa.org</span></li>
+            <li><strong>Child Mind Institute</strong><br /><span>childmind.org — free guides for parents</span></li>
+            <li><strong>GoZen!</strong><br /><span>gozen.com — animated anxiety programs for kids</span></li>
+            <li><strong>Calm</strong><br /><span>calm.com — meditation &amp; sleep stories for kids</span></li>
+          </ul>
+        </div>
+        <div class="resource-card rc-general">
+          <div class="rc-icon">📚</div>
+          <h4>Books We Love</h4>
+          <ul>
+            <li><strong>"The Explosive Child"</strong><br /><span>by Ross W. Greene, PhD</span></li>
+            <li><strong>"Uniquely Human"</strong><br /><span>by Barry M. Prizant, PhD</span></li>
+            <li><strong>"Smart but Stuck"</strong><br /><span>by Marlo Payne Thurman</span></li>
+            <li><strong>"Raising Your Spirited Child"</strong><br /><span>by Mary Sheedy Kurcinka</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="footer-logo">🏮 Jade Village</span>
+        <p>Every brain is beautiful. Every child is worthy of understanding, love, and support.</p>
+      </div>
+      <div class="footer-chars">
+        <img src="images/pho-boy.png" alt="Pho Boy" />
+        <img src="images/bamboo-boy.png" alt="Bamboo Boy" />
+        <img src="images/chop-chip-twins.png" alt="Chop Chip Twins" />
+      </div>
+      <div class="footer-note">
+        <p>This site is for educational purposes and does not replace professional medical or psychological advice. Always consult a qualified healthcare provider for diagnosis and treatment.</p>
+        <p class="footer-copy">© 2025 Jade Village · Made with 💛 for neurodivergent families everywhere</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
